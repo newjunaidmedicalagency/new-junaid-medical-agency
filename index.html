@@ -1,23 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>New Junaid Medical Agency | Quality Healthcare Products</title>
-<meta name="description" content="New Junaid Medical Agency - Your trusted source for pharmaceutical products and healthcare essentials.">
+<meta name="description" content="New Junaid Medical Agency - Pharmaceutical products and healthcare essentials.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
- --navy:#102d42;
- --green:#16866b;
- --light:#f3f8f7;
- --text:#52616b;
- --white:#ffffff;
+:root{
+--navy:#102d42;
+--green:#16866b;
+--light:#f3f8f7;
+--text:#52616b;
+--white:#fff;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -37,14 +36,13 @@ header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px r
 .logo span{display:block;font-size:10px;color:var(--green);letter-spacing:2px;font-weight:700;text-transform:uppercase}
 .nav-links{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:600}
 .nav-links a:hover{color:var(--green)}
-.nav-button,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:#fff;padding:13px 23px;border-radius:7px;font-weight:700;font-size:14px}
-.nav-button:hover,.btn:hover{background:var(--navy)}
+.nav-button,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:#fff;padding:13px 23px;border-radius:7px;font-weight:700;font-size:14px;transition:.25s}
+.nav-button:hover,.btn:hover{background:var(--navy);transform:translateY(-2px)}
 .menu-toggle{display:none;border:0;background:none;font-size:28px;color:var(--navy);cursor:pointer}
 
 .hero{
- background:linear-gradient(90deg,rgba(9,35,52,.92),rgba(9,35,52,.55)),
- url('https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1900&q=85') center/cover;
- min-height:590px;display:flex;align-items:center;color:#fff
+background:linear-gradient(90deg,rgba(9,35,52,.92),rgba(9,35,52,.55)),url('https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1900&q=85') center/cover;
+min-height:590px;display:flex;align-items:center;color:#fff
 }
 .hero-content{max-width:680px;padding:85px 0}
 .eyebrow{color:#80d7bd;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700;margin-bottom:20px}
@@ -136,31 +134,31 @@ footer a:hover{color:#80d7bd}
 .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-align:center;font-size:12px;color:#9eb2b9}
 
 @media(max-width:850px){
- .nav-links{display:none;position:absolute;top:82px;left:0;width:100%;background:#fff;padding:25px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 10px 20px rgba(0,0,0,.08)}
- .nav-links.active{display:flex}
- .menu-toggle{display:block}
- .nav-button{display:none}
- .about-grid,.hours-wrap{grid-template-columns:1fr;gap:35px}
- .brand-grid{grid-template-columns:repeat(3,1fr)}
- .products-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
+.nav-links{display:none;position:absolute;top:82px;left:0;width:100%;background:#fff;padding:25px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 10px 20px rgba(0,0,0,.08)}
+.nav-links.active{display:flex}
+.menu-toggle{display:block}
+.nav-button{display:none}
+.about-grid,.hours-wrap{grid-template-columns:1fr;gap:35px}
+.brand-grid{grid-template-columns:repeat(3,1fr)}
+.products-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:560px){
- .topbar .container{justify-content:center;text-align:center}
- .logo h2{font-size:15px}
- .logo-icon{width:42px;height:42px}
- .hero{min-height:540px}
- .hero h1{letter-spacing:-1.5px}
- .hero p{font-size:15px}
- section{padding:70px 0}
- .trust-strip{grid-template-columns:1fr;margin-top:-20px}
- .trust-item{justify-content:flex-start}
- .brand-grid{grid-template-columns:repeat(2,1fr)}
- .products-grid,.feature-grid,.payment-grid{grid-template-columns:1fr}
- .about-copy h2,.hours-content h2{font-size:30px}
- .about-image,.hours-image{min-height:290px}
- .footer-grid{grid-template-columns:1fr;gap:28px}
- .contact-box{padding:25px 18px}
- .hours-row{gap:12px;font-size:12px}
+.topbar .container{justify-content:center;text-align:center}
+.logo h2{font-size:15px}
+.logo-icon{width:42px;height:42px}
+.hero{min-height:540px}
+.hero h1{letter-spacing:-1.5px}
+.hero p{font-size:15px}
+section{padding:70px 0}
+.trust-strip{grid-template-columns:1fr;margin-top:-20px}
+.trust-item{justify-content:flex-start}
+.brand-grid{grid-template-columns:repeat(2,1fr)}
+.products-grid,.feature-grid,.payment-grid{grid-template-columns:1fr}
+.about-copy h2,.hours-content h2{font-size:30px}
+.about-image,.hours-image{min-height:290px}
+.footer-grid{grid-template-columns:1fr;gap:28px}
+.contact-box{padding:25px 18px}
+.hours-row{gap:12px;font-size:12px}
 }
 </style>
 </head>
@@ -168,317 +166,356 @@ footer a:hover{color:#80d7bd}
 <body>
 
 <div class="topbar">
- <div class="container">
-  <span>Professional Pharmaceutical & Healthcare Supplies</span>
-  <span>Monday – Saturday | 10:00 AM – 5:00 PM</span>
- </div>
+<div class="container">
+<span>Professional Pharmaceutical & Healthcare Supplies</span>
+<span>Monday – Saturday | 10:00 AM – 5:00 PM</span>
+</div>
 </div>
 
 <header>
- <div class="container nav">
-  <a href="#home" class="logo">
-   <div class="logo-icon">+</div>
-   <div>
-    <h2>New Junaid Medical Agency</h2>
-    <span>Healthcare & Pharmaceuticals</span>
-   </div>
-  </a>
-  <nav class="nav-links" id="navLinks">
-   <a href="#home">Home</a>
-   <a href="#about">About Us</a>
-   <a href="#brands">Our Brands</a>
-   <a href="#products">Products</a>
-   <a href="#hours">Opening Hours</a>
-   <a href="#contact">Contact</a>
-  </nav>
-  <a href="#contact" class="nav-button">Get in Touch</a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
- </div>
+<div class="container nav">
+<a href="#home" class="logo">
+<div class="logo-icon">+</div>
+<div>
+<h2>New Junaid Medical Agency</h2>
+<span>Healthcare & Pharmaceuticals</span>
+</div>
+</a>
+
+<nav class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#brands">Our Brands</a>
+<a href="#products">Products</a>
+<a href="#hours">Opening Hours</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a href="#contact" class="nav-button">Get in Touch</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+</div>
 </header>
 
 <main>
 
 <section class="hero" id="home">
- <div class="container">
-  <div class="hero-content">
-   <div class="eyebrow">Your Healthcare Supply Partner</div>
-   <h1>Supporting Better Health Through Quality Care.</h1>
-   <p>Welcome to New Junaid Medical Agency. Explore pharmaceutical products and healthcare essentials from recognised brands, with a commitment to dependable service.</p>
-   <div class="hero-actions">
-    <a href="#products" class="btn">Explore Products</a>
-    <a href="#about" class="btn-outline">Discover Our Agency</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">Your Healthcare Supply Partner</div>
+<h1>Supporting Better Health Through Quality Care.</h1>
+<p>Welcome to New Junaid Medical Agency. Explore pharmaceutical products and healthcare essentials from recognised brands, with a commitment to dependable service.</p>
+<div class="hero-actions">
+<a href="#products" class="btn">Explore Products</a>
+<a href="#about" class="btn-outline">Discover Our Agency</a>
+</div>
+</div>
+</div>
 </section>
 
 <div class="container">
- <div class="trust-strip">
-  <div class="trust-item">
-   <div class="trust-icon">✚</div>
-   <div><strong>Healthcare Focused</strong><small>Serving healthcare needs</small></div>
-  </div>
-  <div class="trust-item">
-   <div class="trust-icon">✓</div>
-   <div><strong>Recognised Brands</strong><small>Multiple pharmaceutical brands</small></div>
-  </div>
-  <div class="trust-item">
-   <div class="trust-icon">◷</div>
-   <div><strong>Convenient Hours</strong><small>Monday to Saturday</small></div>
-  </div>
- </div>
+<div class="trust-strip">
+<div class="trust-item">
+<div class="trust-icon">✚</div>
+<div><strong>Healthcare Focused</strong><small>Serving healthcare needs</small></div>
+</div>
+<div class="trust-item">
+<div class="trust-icon">✓</div>
+<div><strong>Recognised Brands</strong><small>Multiple pharmaceutical brands</small></div>
+</div>
+<div class="trust-item">
+<div class="trust-icon">◷</div>
+<div><strong>Convenient Hours</strong><small>Monday to Saturday</small></div>
+</div>
+</div>
 </div>
 
 <section id="about">
- <div class="container about-grid">
-  <div class="about-image">
-   <div class="image-note"><strong>New Junaid</strong><small>Medical Agency</small></div>
-  </div>
-  <div class="about-copy">
-   <div class="eyebrow">About Our Agency</div>
-   <h2>A Dedicated Name in Pharmaceutical Supplies.</h2>
-   <p>New Junaid Medical Agency is focused on providing access to a range of pharmaceutical products and healthcare essentials.</p>
-   <p>We aim to make product information and brand details easy to explore while maintaining a professional and helpful approach to customer service.</p>
-   <ul class="check-list">
-    <li>Products from multiple pharmaceutical companies</li>
-    <li>A range of medicine categories and healthcare essentials</li>
-    <li>Customer-focused service</li>
-    <li>Clear and convenient business hours</li>
-   </ul>
-   <a href="#contact" class="btn">Contact Our Agency</a>
-  </div>
- </div>
+<div class="container about-grid">
+<div class="about-image">
+<div class="image-note"><strong>New Junaid</strong><small>Medical Agency</small></div>
+</div>
+<div class="about-copy">
+<div class="eyebrow">About Our Agency</div>
+<h2>A Dedicated Name in Pharmaceutical Supplies.</h2>
+<p>New Junaid Medical Agency is focused on providing access to a range of pharmaceutical products and healthcare essentials.</p>
+<p>We aim to make product information and brand details easy to explore while maintaining a professional and helpful approach to customer service.</p>
+<ul class="check-list">
+<li>Products from multiple pharmaceutical companies</li>
+<li>A range of medicine categories and healthcare essentials</li>
+<li>Customer-focused service</li>
+<li>Clear and convenient business hours</li>
+</ul>
+<a href="#contact" class="btn">Contact Our Agency</a>
+</div>
+</div>
 </section>
 
 <section class="brands-section" id="brands">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Our Brand Network</div>
-   <h2>Pharmaceutical Brands</h2>
-   <p>Explore pharmaceutical companies and brands featured by our agency.</p>
-  </div>
-  <div class="brand-grid">
-   <div class="brand-card"><div><h3>Torrent</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Cipla</h3><span>HEALTHCARE</span></div></div>
-   <div class="brand-card"><div><h3>Curewell</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Cadila</h3><span>HEALTHCARE</span></div></div>
-   <div class="brand-card"><div><h3>Alkem</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Jagsonpal</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Alembic</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Mankind</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>GENO Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Wallace Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Intas</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Glenmark</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Ozone</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Torque Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Dr. Reddy's</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Ranbaxy</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Lupin</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Medcell</h3><span>PHARMACEUTICALS</span></div></div>
-   <div class="brand-card"><div><h3>Abbott</h3><span>PHARMACEUTICALS</span></div></div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Our Brand Network</div>
+<h2>Pharmaceutical Brands</h2>
+<p>Explore pharmaceutical companies and brands featured by our agency.</p>
+</div>
+
+<div class="brand-grid">
+<div class="brand-card"><div><h3>Torrent</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Cipla</h3><span>HEALTHCARE</span></div></div>
+<div class="brand-card"><div><h3>Curewell</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Cadila</h3><span>HEALTHCARE</span></div></div>
+<div class="brand-card"><div><h3>Alkem</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Jagsonpal</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Alembic</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Mankind</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>GENO Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Wallace Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Intas</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Glenmark</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Ozone</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Torque Pharmaceuticals</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Dr. Reddy's</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Ranbaxy</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Lupin</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Medcell</h3><span>PHARMACEUTICALS</span></div></div>
+<div class="brand-card"><div><h3>Abbott</h3><span>PHARMACEUTICALS</span></div></div>
+</div>
+</div>
 </section>
 
 <section id="products">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Product Information</div>
-   <h2>Explore Our Medicine Range</h2>
-   <p>A selection of product names shared by the agency. Availability and product details should be confirmed directly.</p>
-  </div>
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Product Information</div>
+<h2>Explore Our Medicine Range</h2>
+<p>A selection of product names shared by the agency. Availability and product details should be confirmed directly.</p>
+</div>
 
-  <!-- PART 2 CONTINUES BELOW -->
+<!-- ABBOTT PRODUCTS -->
+<div class="product-group">
+<h3 class="product-group-title">Abbott Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Abixim O</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Abixim 200</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Amoxyclav 625</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Zithrolect 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicoflox 200</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicoflox O</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ronemox 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ronemox 625</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Floxip TZ</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nuavomin Injection</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>New Safexim 200</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Megamox 625</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Rzole DSR</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Rzole LSR</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicopenta LSR</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Phensedyl LM</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nkacin 250</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nkacin 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Megamox CV Duo</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Abbott Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Abixim O</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Abixim 200</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Amoxclave 625</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<!-- CIPLA PRODUCTS -->
+<div class="product-group">
+<h3 class="product-group-title">Cipla Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Azicip 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Cipcal 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Bilacip</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Bilacip M</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Olox OZ</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Okacet</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Okacet L</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Cheston Cold</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicip Plus</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicip MD</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nicip</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Paracip 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Paracip 650</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Oflox OZ SRF</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Pirox Injection</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Pirox DT Tab</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Pirox Gel</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Clearwax</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Burnheal</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Fourderm</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Pirox</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Cipla Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nicip Plus</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nicip MD</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Pirox</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Pirox DT Tab</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Pirox Gel</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<!-- ALKEM PRODUCTS -->
+<div class="product-group">
+<h3 class="product-group-title">Alkem Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Alkof Cold & Flu</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ketokem Z</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Meganerv PG</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Meganerv PNT</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Meganerv NT</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Meganerv LC</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Dermigen NF+</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ketokem Z Shampoo</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Alkem Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ketokem Z Shampoo</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Alkof Cold & Flu</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ketokem Z</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Meganerv PG</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Meganerv PNT</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Meganerv NT</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Meganerv LC</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Dermigen NF+</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<!-- JAGSONPAL PRODUCTS -->
+<div class="product-group">
+<h3 class="product-group-title">Jagsonpal Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 500 Injection</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Metslone Injection</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Unospas Injection</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Esmopal DSR</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Esmopal 40</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>JP Cold and Flu</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>JP Cold Plus</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Thaipal 100</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ketopal ST</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Doflex Plus</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 500</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 650</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Jagsonpal Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 500 Injection</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Metslone Injection</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Unospas Injection</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Esmopal DSR</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Esmopal 40</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>JP Cold and Flu</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>JP Cold Plus</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Thaipal 100</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ketopal ST</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Doflex Plus</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 500</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Jagcin 650</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<!-- CUREWELL PRODUCTS -->
+<div class="product-group">
+<h3 class="product-group-title">Curewell Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Aluderm IT</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Aluderm Plus</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Cocox DX</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Cocox DX Junior</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nurodal Fort</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nurodal Plus</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Nurodal MD</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Controll Tablet</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Melanon XL</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Simple XL</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ossigem K27</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Allivate N</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Allivate GN</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Mojosalic</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ofix OZ</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ivon Plus Tablet</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Ivon Plus SRF</h3><p>Product information provided by the agency.</p></div>
+<div class="product-card"><div class="product-icon">✚</div><h3>Pacifi</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Curewell Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Aluderm IT</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Aluderm Plus</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Cocox DX</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Cocox DX Junior</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nurodal Fort</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nurodal Plus</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nurodal MD</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Controll Tablet</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Melanon XL</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Simple XL</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ossigem K27</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Allivate N</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Allivate GN</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Mojosalic</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ofix OZ</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ivon Plus Tablet</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ivon Plus SRF</h3><p>Ask the agency for availability and details.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Pacifi</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<!-- TORQUE PHARMACEUTICALS -->
+<div class="product-group">
+<h3 class="product-group-title">Torque Pharmaceuticals Products</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Ketomac</h3><p>Product information provided by the agency.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Torque Pharmaceuticals Products</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ketomac</h3><p>Ask the agency for availability and details.</p></div>
-   </div>
-  </div>
+<div class="product-group">
+<h3 class="product-group-title">Other Medicines</h3>
+<div class="products-grid">
+<div class="product-card"><div class="product-icon">✚</div><h3>Other Medicines</h3><p>Enquire about other medicine categories and healthcare essentials.</p></div>
+</div>
+</div>
 
-  <div class="product-group">
-   <h3 class="product-group-title">Other Medicines</h3>
-   <div class="products-grid">
-    <div class="product-card"><div class="product-icon">✚</div><h3>Other Medicines</h3><p>Enquire about other medicine categories and healthcare essentials.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Zithrolect 500</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nicoflox 200</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nicoflox O</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ronemox 500</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Ronemox 625</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Floxip TZ</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nuavomin Injection</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>New Safexim 200</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Megamox 625</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Rzole DSR</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Rzole LSR</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nicopenta LSR</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Phensedyl LM</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nkacin 250</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Nkacin 500</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-    <div class="product-card"><div class="product-icon">✚</div><h3>Megamox CV Duo</h3><p>Manufacturer to be confirmed with the agency.</p></div>
-   </div>
-  </div>
-
-  <p class="product-note">
-   Product listing is for general information only. Medicines may require a valid prescription and are subject to applicable regulations. Please confirm availability and suitability with a qualified professional.
-  </p>
- </div>
+<p class="product-note">Product listing is for general information only. Availability, exact pack name and product details should be confirmed with the agency. Medicines may require a valid prescription and must be used only under the guidance of a qualified healthcare professional.</p>
+</div>
 </section>
 
 <section class="feature-section">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Our Approach</div>
-   <h2>Professional Service, Clear Information.</h2>
-   <p>We aim to make your interaction with our agency straightforward and convenient.</p>
-  </div>
-  <div class="feature-grid">
-   <div class="feature-card"><div class="product-icon">✚</div><h3>Healthcare Products</h3><p>Explore information about a range of pharmaceutical and healthcare products.</p></div>
-   <div class="feature-card"><div class="product-icon">◎</div><h3>Multiple Brands</h3><p>Discover the pharmaceutical companies and product names featured by our agency.</p></div>
-   <div class="feature-card"><div class="product-icon">◷</div><h3>Convenient Timings</h3><p>Plan your visit during our listed business hours, Monday through Saturday.</p></div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Our Approach</div>
+<h2>Professional Service, Clear Information.</h2>
+<p>We aim to make your interaction with our agency straightforward and convenient.</p>
+</div>
+<div class="feature-grid">
+<div class="feature-card"><div class="product-icon">✚</div><h3>Healthcare Products</h3><p>Explore information about a range of pharmaceutical and healthcare products.</p></div>
+<div class="feature-card"><div class="product-icon">◎</div><h3>Multiple Brands</h3><p>Discover the pharmaceutical companies and product names featured by our agency.</p></div>
+<div class="feature-card"><div class="product-icon">◷</div><h3>Convenient Timings</h3><p>Plan your visit during our listed business hours, Monday through Saturday.</p></div>
+</div>
+</div>
 </section>
 
 <section id="hours">
- <div class="container hours-wrap">
-  <div class="hours-image"></div>
-  <div class="hours-content">
-   <div class="eyebrow">Plan Your Visit</div>
-   <h2>Our Business Hours</h2>
-   <p>We welcome enquiries during our regular business hours.</p>
-   <div class="hours-table">
-    <div class="hours-row"><span>Monday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Tuesday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Wednesday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Thursday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Friday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Saturday</span><span>10:00 AM – 5:00 PM</span></div>
-    <div class="hours-row"><span>Sunday</span><span class="closed">Closed</span></div>
-   </div>
-  </div>
- </div>
+<div class="container hours-wrap">
+<div class="hours-image"></div>
+<div class="hours-content">
+<div class="eyebrow">Plan Your Visit</div>
+<h2>Our Business Hours</h2>
+<p>We welcome enquiries during our regular business hours.</p>
+<div class="hours-table">
+<div class="hours-row"><span>Monday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Tuesday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Wednesday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Thursday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Friday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Saturday</span><span>10:00 AM – 5:00 PM</span></div>
+<div class="hours-row"><span>Sunday</span><span class="closed">Closed</span></div>
+</div>
+</div>
+</div>
 </section>
 
 <section class="payment-section">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Payment Convenience</div>
-   <h2>Available Payment Options</h2>
-   <p>Digital payment options shared by the agency.</p>
-  </div>
-  <div class="payment-grid">
-   <div class="payment-card"><div class="product-icon" style="margin:0 auto 15px;">₹</div><h3>MPay</h3><p>Digital payment option</p></div>
-   <div class="payment-card"><div class="product-icon" style="margin:0 auto 15px;">G</div><h3>Google Pay</h3><p>UPI digital payment option</p></div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Payment Convenience</div>
+<h2>Available Payment Options</h2>
+<p>Digital payment options shared by the agency.</p>
+</div>
+<div class="payment-grid">
+<div class="payment-card"><div class="product-icon" style="margin:0 auto 15px;">₹</div><h3>MPay</h3><p>Digital payment option</p></div>
+<div class="payment-card"><div class="product-icon" style="margin:0 auto 15px;">G</div><h3>Google Pay</h3><p>UPI digital payment option</p></div>
+</div>
+</div>
 </section>
 
 <section class="contact-section" id="contact">
- <div class="container">
-  <div class="section-heading">
-   <div class="eyebrow">Get in Touch</div>
-   <h2>We Are Here to Help.</h2>
-   <p>For product enquiries and business information, contact New Junaid Medical Agency.</p>
-  </div>
-  <div class="contact-box">
-   <h3>New Junaid Medical Agency</h3>
-   <p>For general enquiries, reach us through our business email.</p>
-   <p><strong>Email:</strong><br><a href="mailto:kyandaywajid123400@gmail.com">kyandaywajid123400@gmail.com</a></p>
-   <a class="btn" href="mailto:kyandaywajid123400@gmail.com">Send an Email</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Get in Touch</div>
+<h2>We Are Here to Help.</h2>
+<p>For product enquiries and business information, contact New Junaid Medical Agency.</p>
+</div>
+<div class="contact-box">
+<h3>New Junaid Medical Agency</h3>
+<p>For general enquiries, reach us through our business email.</p>
+<p><strong>Email:</strong><br><a href="mailto:kyandaywajid123400@gmail.com">kyandaywajid123400@gmail.com</a></p>
+<a class="btn" href="mailto:kyandaywajid123400@gmail.com">Send an Email</a>
+</div>
+</div>
 </section>
 
 </main>
 
 <footer>
- <div class="container">
-  <div class="footer-grid">
-   <div><h3>New Junaid Medical Agency</h3><p>Pharmaceutical products and healthcare essentials, with a focus on professional service and clear information.</p></div>
-   <div><h3>Quick Links</h3><div class="footer-links"><a href="#home">Home</a><a href="#about">About Us</a><a href="#brands">Our Brands</a><a href="#products">Products</a></div></div>
-   <div><h3>Contact Information</h3><div class="footer-links"><a href="mailto:kyandaywajid123400@gmail.com">Email Us</a><a href="#hours">Business Hours</a><a href="#contact">Get in Touch</a></div></div>
-  </div>
-  <div class="copyright">© <span id="year"></span> New Junaid Medical Agency. All rights reserved.</div>
- </div>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>New Junaid Medical Agency</h3>
+<p>Pharmaceutical products and healthcare essentials, with a focus on professional service and clear information.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#brands">Our Brands</a>
+<a href="#products">Products</a>
+</div>
+</div>
+<div>
+<h3>Contact Information</h3>
+<div class="footer-links">
+<a href="mailto:kyandaywajid123400@gmail.com">Email Us</a>
+<a href="#hours">Business Hours</a>
+<a href="#contact">Get in Touch</a>
+</div>
+</div>
+</div>
+<div class="copyright">© <span id="year"></span> New Junaid Medical Agency. All rights reserved.</div>
+</div>
 </footer>
 
 <script>
@@ -486,13 +523,13 @@ const menuToggle=document.getElementById('menuToggle');
 const navLinks=document.getElementById('navLinks');
 
 menuToggle.addEventListener('click',()=>{
- navLinks.classList.toggle('active');
+navLinks.classList.toggle('active');
 });
 
 document.querySelectorAll('.nav-links a').forEach(link=>{
- link.addEventListener('click',()=>{
-  navLinks.classList.remove('active');
- });
+link.addEventListener('click',()=>{
+navLinks.classList.remove('active');
+});
 });
 
 document.getElementById('year').textContent=new Date().getFullYear();
@@ -500,8 +537,3 @@ document.getElementById('year').textContent=new Date().getFullYear();
 
 </body>
 </html>
-
-
-
-
-
